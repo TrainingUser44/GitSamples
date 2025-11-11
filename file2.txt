@@ -1,3 +1,8 @@
 initial project setup
 modified for userstory2
+<<<<<<< Updated upstream
 modified for userstory3 - Hotfix 
+=======
+
+created for userstory4
+>>>>>>> Stashed changes
